@@ -29,6 +29,7 @@ reach me at ackberrie[at]gmail[dot]com
 
 ### projects
 
+- [Exorcist](https://github.com/Ackberry/exorcist) — npm dependency scanner; deterministic rules flag suspect packages and a local Gemma 3 4B model judges them through a Mastra workflow, with Sentry agent tracing.
 - [Alleaf](https://github.com/Gustavo-Galvao-e-Silva/Alleaf) — wearable stress-support app; contributed frontend, data visualizations, and text-to-speech integration.
 - [Aegis](https://github.com/Ackberry/Aegis) — team-built space-weather forecasting and edge-device telemetry dashboard using NOAA data, LightGBM, and ESP32 sensors.
 - [Haraesume](https://github.com/Ackberry/haraesume) — AI resume tailoring with a Go backend, React frontend, and LaTeX-to-PDF generation.
