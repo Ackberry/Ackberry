@@ -2,6 +2,7 @@
 
 [ackberry.dev](https://ackberry.dev) <br>
 [Letterboxd](https://letterboxd.com/KillingSanta69/) <br>
+[Spotify](https://open.spotify.com/user/sgo8xltf68psja7tjpshmylzc) <br>
 
 ```go
 func main() {
