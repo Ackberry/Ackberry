@@ -16,12 +16,12 @@ func main() {
 	}
 
 	deep := Me{
-		Role:       "Software Engineer Intern at Fedcon",
+		Role:       "unemployed",
 		School:     "Computer Science at University of South Florida",
-		Previously: []string{"Software Engineer Intern at CacheAI", "Robotics Researcher at USF RARE Lab"},
-		BuildsWith: []string{"Go", "Python", "TypeScript", "Next.js", "PostgreSQL"},
+		Previously: []string{"Fedcon", "cacheAI", "Rare Lab"},
+		BuildsWith: []string{"Go", "Python", "C++", "Typescript", "Next.js", "PostgreSQL"},
 		Work:       []string{"AI systems", "backend APIs", "developer tools"},
-		Interests:  []string{"billiards", "movies", "music"},
+		Interests:  []string{"dj", "billiards", "movies", "music"},
 	}
 }
 ```
